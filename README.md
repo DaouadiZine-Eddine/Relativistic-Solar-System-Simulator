@@ -54,7 +54,7 @@ View from the top :
 <img width="1913" height="1004" alt="image" src="https://github.com/user-attachments/assets/e6e2d1de-0906-4c98-9184-e7dd7247611e" />
 
 
-Mercury near saturn :
+Mercury close to the Sun :
 
 
 <img width="1916" height="996" alt="image" src="https://github.com/user-attachments/assets/e1887049-7886-4dfd-9b68-cf32964283d2" />
